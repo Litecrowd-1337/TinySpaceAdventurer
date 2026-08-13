@@ -6,7 +6,7 @@ Static support/legal pages for the *Tiny Space Adventures* iOS app, hosted via G
 
 - `index.html` — landing page
 - `support.html` — support / FAQ page (App Store Connect Support URL)
-- `privacy.html` — privacy policy (planned, not yet added)
+- `privacy.html` — privacy policy (App Store Connect Privacy Policy URL)
 
 ## Hosting
 
